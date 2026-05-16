@@ -1,0 +1,18 @@
+div{
+    height: 100px;
+    width:100px;
+    background-color: grey;
+   border: 2px solid black;
+   transition-property: all;
+   transition-duration: 2s;
+   transition-timing-function: ease-in;
+   transform: skew(45deg);
+ 
+}
+div:hover{
+    background-color: rgb(231, 8, 8);
+    color: aqua;
+    font-size: 20px;
+    transform:translateX(50000px);
+    
+}

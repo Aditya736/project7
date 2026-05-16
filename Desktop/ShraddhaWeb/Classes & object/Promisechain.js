@@ -1,0 +1,15 @@
+function getData(dataID) {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      console.log("data", dataID);
+      resolve("success");
+    }, 3000);
+  });
+}
+
+getData(1).then((res) => {
+  console.log(res);
+  getData(2).then((res) => {
+    console.log(res);
+  });
+});

@@ -1,0 +1,45 @@
+li{
+    display: inline-block;
+    list-style-type: none;
+    background-color: pink;
+    
+}
+ul{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+  
+.navbar {
+      border: 2px solid red;
+      background-color: #ffe5e5;
+      padding: 10px;
+    }
+
+    /* ul inside navbar */
+    .navbar ul {
+      border: 2px solid blue;
+      background-color: #e5f0ff;
+      padding: 10px;
+      margin: 0;
+      list-style: none;
+    }
+
+    /* li inside ul */
+    .navbar ul li {
+      border: 2px solid green;
+      background-color: #e5ffe5;
+      padding: 5px;
+      margin: 5px 0;
+    }
+
+    /* anchor links */
+    .navbar ul li a {
+      text-decoration: none;
+      color: black;
+    }

@@ -1,0 +1,18 @@
+*{
+    font-family: 'Times New Roman', Times, serif ;
+}
+h1{
+    text-transform: capitalize;
+    text-align: center;
+}
+
+#outer{
+    text-transform: capitalize;
+    font-family: 20px;
+    color: red;
+    
+}
+#inner{
+    text-transform: capitalize;
+    font-family: 10px;
+}
