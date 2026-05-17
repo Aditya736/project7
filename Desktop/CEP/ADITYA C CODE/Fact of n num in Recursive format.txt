@@ -1,0 +1,18 @@
+#include <stdio.h>
+int fact(int n);
+//fact of n number using recursion
+
+int main() {
+   
+   printf("fact of N number is %d",fact(5));
+
+    return 0;
+}
+int fact(int n){
+    if(n==1){
+        return 1;
+    }
+    int A = fact(n-1);
+    int factN = A*n;
+    return  factN;
+}
